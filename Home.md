@@ -1,1 +1,1 @@
-Welcome to the spycodes wiki!
+Welcome to Spycodes wiki!
