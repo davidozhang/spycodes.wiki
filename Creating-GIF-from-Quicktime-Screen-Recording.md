@@ -1,3 +1,6 @@
-- `ffmpeg -y -i _location-of-input-mov-file_ -vf fps=10,palettegen palette.png`
+See https://github.com/vvo/gifify for installation instructions for gifify, including dependencies.
 
-- `ffmpeg -i _location-of-input-mov-file_ -i palette.png -filter_complex "fps=10,paletteuse" _location-of-output-gif-file_`
+Hack to make gifify work:
+`brew switch icu4c 58.2`
+
+`gifify _input_mov_ -o _output_gif_ --resize 180:-1`
