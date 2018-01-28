@@ -9,4 +9,5 @@ Here's how Spycodes' in-house on-boarding view is built. We define the entire fl
 - We define an `SCPageViewFlows` object that stores the data-side of the page view flows. Each `SCPageViewFlowViewController` contains a page view flow manager that stores this data (see `Spycodes/Managers/SCPageViewFlowManager.swift`) for the logic on how to manage the page view flow data.
 
 - Each `SCPageViewFlowEntryViewController` contains an index to allow it to atomically know its position with respect to the other entries
+
 - The initial page view flow entry view controller is assigned an index of 0. Now, we use the page view flow manager to see if we can generate the next/previous page view flow entries based on the user's swipe direction. If the manager can return a valid page view flow, then we can safely create a new page view flow entry view controller and populate it with the respective data.
